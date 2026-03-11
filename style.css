@@ -16,3 +16,14 @@ body {
     margin: 24px auto;
 }
 
+main {
+    padding: 24px;
+}
+
+section + section {
+    margin-top: 24px;
+}
+
+#about p + p {
+    margin-top: 15px;
+}
